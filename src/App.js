@@ -16,14 +16,17 @@ const Container = styled.div`
 `;
 
 const buttonStyle = {
-  padding: "8px 16px",
-  marginLeft: "10px",
-  marginTop: "10px",
-  backgroundColor: "#fedd05ff",
-  color: "#7600f4ff",
+  padding: "12px 20px",
   border: "none",
+  borderRadius: "8px",
+  background: "linear-gradient(135deg, #4facfe, #00f2fe)",
+  color: "#fff",
+  fontWeight: 600,
   cursor: "pointer",
+  transition: "background 0.3s ease, transform 0.2s ease",
 };
+
+
 
 export default class App extends Component {
   state = {
