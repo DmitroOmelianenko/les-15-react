@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/les-15-react/static/css/main.9e539529.css",
-    "main.js": "/les-15-react/static/js/main.6b7520f3.js",
+    "main.js": "/les-15-react/static/js/main.1649c426.js",
     "index.html": "/les-15-react/index.html",
     "main.9e539529.css.map": "/les-15-react/static/css/main.9e539529.css.map",
-    "main.6b7520f3.js.map": "/les-15-react/static/js/main.6b7520f3.js.map"
+    "main.1649c426.js.map": "/les-15-react/static/js/main.1649c426.js.map"
   },
   "entrypoints": [
     "static/css/main.9e539529.css",
-    "static/js/main.6b7520f3.js"
+    "static/js/main.1649c426.js"
   ]
 }
